@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 80px;
+
+}
+
+
+.free-quotes {
+  padding-top: 10px; /* Add extra space from top */
+}
+
+#mainheader{
+      min-height: 100vh; /* full screen */
+    width: 100%;
+    display: flex;
+    align-items: center;
+    color: white;
+
+    background-image:
+      linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('../images/header.jpg');
+
+     background-repeat: no-repeat;
+     background-position: center center;
+     background-size: cover;
+     background-attachment: fixed;
+}
+
+.custom-navbar {
+  z-index: 9999;
+  background: rgba(0,0,0,0.2);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.custom-navbar.scrolled {
+  background: rgba(0,0,0,0.95);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* header {
+  min-height: 100vh;
+  background:
+    url('../images/header.jpg') no-repeat center center / cover;
+} */
+
+
+/* #thankyouheader{
+  background-image: url('../images/thankyou\ banner.jpg');
+} */
+
+footer {
+    position: relative;
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), /* black overlay with 30% opacity */
+        url('../images/banner.jpg') no-repeat center center;
+    background-size: cover;
+    color: #fff; /* Footer text color */
+    padding: 50px 0;
+}
+
+
+.card-img-top {
+  height: 220px;          /* same height for all images */
+  object-fit: cover;      /* crop image properly */
+  width: 100%;
+}
+
+
+/* Main white block styling */
+.image-box {
+  background-color: rgb(255, 255, 255);
+  padding: 15px;
+  border-radius: 16px;
+  position: relative;
+  box-shadow: 0 100px 50px rgba(0,0,0,0.1);
+}
+
+/* Large Image - main card */
+.large-image {
+  max-width: 300px;
+}
+
+/* Small Image - overlapping */
+.small-image {
+  top: -30px;      /* Moves up */
+  right: -10px;    /* Moves slightly right */
+  max-width: 200px;
+  z-index: 10;
+}
+
+@media (max-width: 768px) {
+  .small-image {
+    top: 200px;
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+
+.navbar-nav .nav-link {
+  color: white; /* normal color */
+  transition: color 0.3s ease; /* smooth color change on hover */
+}
+
+
+
+
+
+
+.navbar-nav .nav-link:hover {
+  color: #ff0000; /* hover color */
+}
+
+
+
+/* Default navbar */
+.custom-navbar {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  background-color: transparent;
+}
+
+/* Navbar after scroll */
+.custom-navbar.scrolled {
+  background-color: rgba(0, 0, 0, 0.95); /* Dark background */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.custom-navbar {
+  background: rgba(0,0,0,0.85); /* visible */
+  z-index: 9999;
+}
+
+
+.thankyoutext{
+  font-size: 70px;
+}
+
+.container .thankyoutext:hover{
+  color: rgb(255, 0, 0);
+}
+
+
+
+.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* full screen */
+  overflow: hidden;
+}
+
+#thankyouheader {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* full viewport height */
+  overflow: hidden;
+}
+
+.banner-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* makes video cover header */
+  transform: translate(-50%, -50%);
+  z-index: 0; /* behind content */
+  opacity: 0.5; /* optional dim for readability */
+}
+
+.banner-content {
+  position: relative;
+  z-index: 1; /* ensures text/buttons appear above video */
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+}
+
+.card {
+  background-color: #dc3545;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* fixed */
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 15px 30px rgba(0,0,0,0.2); /* fixed */
+}
+
+

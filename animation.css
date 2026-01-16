@@ -1,0 +1,74 @@
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+.hero-text {
+  animation: fadeInUp 1s ease forwards;
+}
+
+
+@keyframes fadeInUp{
+
+    from { opacity: 0; transform: translateX(50px);}
+    to{ opacity: 1; transform: translateX();}
+
+
+}
+
+.options{
+    animation: fadeInUp 1s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+#thank{
+  animation: zoom 1s ease forwards;
+}
+
+#logo {
+  animation: zoomIn 1s ease forwards;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.btn {
+  animation: zoomIn 1s ease forwards;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+.card{
+  background-color: #dc3545;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease ;. /* <-- ERROR */
+}
+
+.card :hover{ /* <-- ERROR */
+  transform: translateY(-10px);
+  box-shadow: 0px 15px 30px rbga(0,0,0,0.2); /* <-- ERROR */
+}
+
